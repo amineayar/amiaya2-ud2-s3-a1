@@ -1,0 +1,68 @@
+/* ==================================
+   FRAMEWORK CSS - SISTEMA 12 COLUMNAS
+   ================================== */
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* FILAS */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+/* GUTTERS */
+[class*="col-"] {
+  padding-left: 8px;
+  padding-right: 8px;
+  margin-bottom: 16px;
+}
+
+/* SISTEMA DE 12 COLUMNAS */
+.col-1  { width: 8.3333%; }
+.col-2  { width: 16.6667%; }
+.col-3  { width: 25%; }
+.col-4  { width: 33.3333%; }
+.col-5  { width: 41.6667%; }
+.col-6  { width: 50%; }
+.col-7  { width: 58.3333%; }
+.col-8  { width: 66.6667%; }
+.col-9  { width: 75%; }
+.col-10 { width: 83.3333%; }
+.col-11 { width: 91.6667%; }
+.col-12 { width: 100%; }
+
+/* IMÁGENES RESPONSIVE */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* CHECKER */
+body.checker * {
+  outline: 1px solid red;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 700px) {
+
+  [class*="col-"] {
+    width: 100%;
+  }
+
+}
